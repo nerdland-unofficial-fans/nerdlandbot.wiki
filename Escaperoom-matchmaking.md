@@ -63,11 +63,11 @@ When a user chooses to initiate a matchmaking, the following steps follow:
 Minimum team size: XXX
 Maximum team size: YYY
 
-Bot should always prefer rooms that have already been played for smaller groups.
+Bot should always prefer rooms that have already been played by others for smaller groups.
 Bot should only use rooms that have not yet been played much for larger groups.
 (large/small groups to be defined)
 
-## Algorithm
+## Naive basic Algorithm
 ### Group split logic
 If the groups need to be split, the following logic will be followed to do so and balance them out.
 ```
