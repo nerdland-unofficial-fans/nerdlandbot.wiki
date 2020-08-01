@@ -1,0 +1,35 @@
+# Context
+Currently the people in the Nerdland Discord track who has played which escape room in a Google sheet. Based on the tracking sheet they can then make an informed decision as to which escaperoom to play with which players.
+
+The idea behind the matchmaking is to:
+* move the tracking to the bot
+* let the bot do the assignment of people to teams who play a certain escaperoom
+
+# High level overview
+To implement this, the following items need to be implemented in the bot:
+1. A system for tracking escaperooms played by Nerdland users.
+1. Commands that enable users to log their escaperooms played.
+1. Commands that enable user to see which escaperooms a specific user has player or which users have played a specific escaperoom
+1. Commands that initiate and validate matchmaking based on the algorithm below
+
+## Tracking
+Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv file maintained by the bot (easy way to read in, alter, and write out using the pandas library if necessary).
+
+Command _?Escape_ returns the user with a list of actions he/she can take:
+* log played escaperoom
+* list escaperooms by player
+* list players by escaperoom
+* initiate matchmaking
+
+## logging
+
+
+##
+
+#Matchmaking
+
+## Hard rules and contstraints
+
+## Algorithm
+### Described logic
+### Pseudo code
