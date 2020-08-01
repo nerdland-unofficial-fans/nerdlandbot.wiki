@@ -87,31 +87,16 @@ assign top half of list to group 1, bottom half to group 2
 
 
 ### Escaperoom selection logic
-**_FOR SMALL GROUPS_**
-
 ```
+Calculate sum of plays per escaperoom over full list of users (1)
+
 Filter dataframe to only retain the data of the participants registered
+Calculate sum of plays per escaperoom over filtered datafame
+Filter out escaperooms where sum of plays > 0
 
-aggregate for each escaperoom the number of participants who have played this escaperoom.
+join result of (1) into dataframe
 
-filter out escaperooms where number of participants == total number of participants in session
-#assuming we don't want to play a room that everyone has already played
+order escaperooms by number of plays from (1) descending.
 
-order escaperooms by number of participants who already played it descending.
-
-iterate through escaperooms: 
-    if escaperoom has participant who has plays > 3, discard escaperoom from list
-
-choose first escaperoom in ordered list (this is the room with the most played but no participant has played it more than 3 times)
-```
-
-**_FOR LARGE GROUPS_**
-```
-Filter dataframe to only retain the data of the participants registered
-
-aggregate for each escaperoom the number of participants who have played this escaperoom.
-
-order escaperooms by number of participants who already played it ascending.
-
-pick first escaperoom in ordered list
+choose first escaperoom in ordered list (this is a room that has not been played by the group but has the most plays by other participants)
 ```
