@@ -76,8 +76,8 @@ aggregate for each escaperoom the number of participants who have played this es
 filter out escaperooms where number of participants == total number of participants in session
 _assuming we don't want to play a room that everyone has already played_
 
-order escaperooms by number of participants who already played it
-iterate through escaperooms
-   if escaperoom has participant who has plays > 3, discard escaperoom from list
+order escaperooms by number of participants who already played it.
 
-first escaperoom in ordered list
+iterate through escaperooms: if escaperoom has participant who has plays > 3, discard escaperoom from list
+
+choose first escaperoom in ordered list (this is the room with the most played but no participant has played it more than 3 times)
