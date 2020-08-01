@@ -5,7 +5,7 @@ The idea behind the matchmaking is to:
 * move the tracking to the bot
 * let the bot do the assignment of people to teams who play a certain escaperoom
 
-# High level overview
+# Overview
 To implement this, the following items need to be implemented in the bot:
 1. A system for tracking escaperooms played by Nerdland users.
 1. Commands that enable users to log their escaperooms played.
@@ -13,7 +13,10 @@ To implement this, the following items need to be implemented in the bot:
 1. Commands that initiate and validate matchmaking based on the algorithm below
 
 # Tracking
-Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv file maintained by the bot (easy way to read in, alter, and write out using the pandas library if necessary).
+Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv maintained by the bot (easy way to read in, alter, and 
+write out using the pandas library if necessary).
+Schema of this CSV would be: `user|tabletop|escaperoom1|escaperoom2|escaperoom3|...|...|...` where _escaperoom_ column names would depend on the configuration list below.
+
 A configuration file will also need to be added to hold the available escaperooms and their associated emojis
 
 Command _?Escape_ returns the user with a list of actions he/she can take:
@@ -24,7 +27,7 @@ Command _?Escape_ returns the user with a list of actions he/she can take:
 
 # logging
 when the user chooses the option to log a played escaperoom, the following steps follow:
-1. bot presents list of escaperooms
+1. bot presents list of escaperooms (based on configuration file)
 1. user chooses escaperoom played (Bob: through emoji reactions or through message, not sure of best approach here)
 1. bot asks for confirmation
 1. user confirms
