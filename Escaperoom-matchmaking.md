@@ -21,12 +21,18 @@ Command _?Escape_ returns the user with a list of actions he/she can take:
 * list players by escaperoom
 * initiate matchmaking
 
-#logging
+# logging
+when the user chooses the option to log a played escaperoom, the following steps follow:
+* bot presents list of escaperooms
+* user chooses escaperoom played (Bob: through emoji reactions or through message, not sure of best approach here)
+* bot asks for confirmation
+* user confirms
+* bot increases count for user/escaperoom combination with 1
+
+# listing 
 
 
-#listing 
-
-#Matchmaking
+# Matchmaking
 
 ## Hard rules and contstraints
 
