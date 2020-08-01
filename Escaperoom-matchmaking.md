@@ -82,6 +82,8 @@ order escaperooms by number of participants who already played it descending.
 iterate through escaperooms: if escaperoom has participant who has plays > 3, discard escaperoom from list
 
 choose first escaperoom in ordered list (this is the room with the most played but no participant has played it more than 3 times)
+
+
 _FOR LARGE GROUPS_
 Filter dataframe to only retain the data of the participants registered
 
