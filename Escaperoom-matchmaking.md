@@ -34,7 +34,17 @@ when the user chooses the option to log a played escaperoom, the following steps
 1. bot increases count for user/escaperoom combination with 1
 
 # listing 
+## per user
+When a user chooses to list the escaperooms by player, the following steps follow:
+1. bot asks for username
+1. user answers with username
+1. bot replies with list of escaperooms played by chosen user and the number of plays
 
+## per escaperoom
+When a user chooses to list the players by escaperoom, the following steps follow:
+1. bot presents list of escaperooms (similar to logging)
+1. user chooses escaperoom
+1. bot replies with list of players who played the escaperoom and the number of plays
 
 # Matchmaking
 
