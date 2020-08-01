@@ -12,7 +12,7 @@ To implement this, the following items need to be implemented in the bot:
 1. Commands that enable user to see which escaperooms a specific user has player or which users have played a specific escaperoom
 1. Commands that initiate and validate matchmaking based on the algorithm below
 
-## Tracking
+# Tracking
 Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv file maintained by the bot (easy way to read in, alter, and write out using the pandas library if necessary).
 
 Command _?Escape_ returns the user with a list of actions he/she can take:
@@ -21,10 +21,10 @@ Command _?Escape_ returns the user with a list of actions he/she can take:
 * list players by escaperoom
 * initiate matchmaking
 
-## logging
+#logging
 
 
-##
+#listing 
 
 #Matchmaking
 
