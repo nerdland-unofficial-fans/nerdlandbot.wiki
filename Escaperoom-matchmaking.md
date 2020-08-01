@@ -61,6 +61,11 @@ When a user chooses to initiate a matchmaking, the following steps follow:
 1. all participants get message from bot that escaperoom will start at chosen starttime and who they will be playing with
 
 ## Hard rules and contstraints
+Minimum team size: XXX
+
+Bot should always prefer rooms that have already been played for smaller groups.
+Bot should only use rooms that have not yet been played much for larger groups.
+(large/small groups to be defined)
 
 ## Algorithm
 ### Described logic
