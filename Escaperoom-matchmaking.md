@@ -14,6 +14,7 @@ To implement this, the following items need to be implemented in the bot:
 
 # Tracking
 Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv file maintained by the bot (easy way to read in, alter, and write out using the pandas library if necessary).
+A configuration file will also need to be added to hold the available escaperooms and their associated emojis
 
 Command _?Escape_ returns the user with a list of actions he/she can take:
 * log played escaperoom
