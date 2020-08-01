@@ -68,24 +68,45 @@ Bot should only use rooms that have not yet been played much for larger groups.
 (large/small groups to be defined)
 
 ## Algorithm
-### Described logic
+### Group split logic
+If the groups need to be split, the following logic will be followed to do so and balance them out.
+```
+Filter dataframe to only retain the data of the participants registered
+
+aggregate per player the number of plays (sum all columns)
+
+order by number of plays descending
+
+#for balances assignment
+step through list:
+   assign user to group 1 on even steps, group 2 on uneven steps
+
+#for experience based assignment
+assign top half of list to group 1, bottom half to group 2
+```
+
+
+### Escaperoom selection logic
 **_FOR SMALL GROUPS_**
 
+```
 Filter dataframe to only retain the data of the participants registered
 
 aggregate for each escaperoom the number of participants who have played this escaperoom.
 
 filter out escaperooms where number of participants == total number of participants in session
-_assuming we don't want to play a room that everyone has already played_
+#assuming we don't want to play a room that everyone has already played
 
 order escaperooms by number of participants who already played it descending.
 
-iterate through escaperooms: if escaperoom has participant who has plays > 3, discard escaperoom from list
+iterate through escaperooms: 
+    if escaperoom has participant who has plays > 3, discard escaperoom from list
 
 choose first escaperoom in ordered list (this is the room with the most played but no participant has played it more than 3 times)
+```
 
 **_FOR LARGE GROUPS_**
-
+```
 Filter dataframe to only retain the data of the participants registered
 
 aggregate for each escaperoom the number of participants who have played this escaperoom.
@@ -93,3 +114,4 @@ aggregate for each escaperoom the number of participants who have played this es
 order escaperooms by number of participants who already played it ascending.
 
 pick first escaperoom in ordered list
+```
