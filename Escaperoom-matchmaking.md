@@ -48,16 +48,15 @@ When a user chooses to list the players by escaperoom, the following steps follo
 
 # Matchmaking
 When a user chooses to initiate a matchmaking, the following steps follow:
-1. bot asks to submit usernames of other players who want to play
-1. user submits usernames (one per message with a reply of bot that username has been registered, or error if user does not exist)
-1. user submits end when he has submitted last username
+1. bot asks when game will start
+1. user sets starttime
+1. bot puts out a message asking people to register by reacting with an emoji
+1. bot closes registration after 1 minute
 1. bot checks if constraints on usernames are satisfied and reports back to user
 1. bot asks (if group to large) to split into teams
 1. user confirms or denies team split
 1. bot calculates optimal Escaperoom assignment to teams and reports back to user (see algorithm)
 1. user confirms
-1. bot asks when game will start
-1. user sets starttime
 1. all participants get message from bot that escaperoom will start at chosen starttime and who they will be playing with
 
 ## Hard rules and contstraints
