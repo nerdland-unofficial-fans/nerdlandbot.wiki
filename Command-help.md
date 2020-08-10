@@ -2,7 +2,7 @@ Every new commands needs the messages for the help function.
 
 This is done in the decorator as follows: 
 
-@commands.command(name="command name", brief="command brief", usage="argument(s)", help="command help")
+`@commands.command(name="command name", brief="command brief", usage="argument(s)", help="command help")`
 
 with: 
 
