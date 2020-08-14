@@ -15,14 +15,13 @@ To implement this, the following items need to be implemented in the bot:
 # Tracking
 Tracking can be done by migrating the data currently held in the Google Sheet to a simple csv maintained by the bot (easy way to read in, alter, and 
 write out using the pandas library if necessary).
-Schema of this CSV would be: `user|tabletop|escaperoom1|escaperoom2|escaperoom3|...|...|...`
 
 # Commands
-* `i_escaped <escaperoom>`: registers that someone played an escaperoom
-* `who_escaped [escaperoom]`: lists the people that played an escaperoom
-* `where_escaped [@-mention]`: lists the rooms played by someone
-* `lets_escape [timeslot]`: plans a escaperoom for that day or reports when there is a game planned. Let's people register by adding reaction emoji
-* `start_escape`: kicks off the matchmaking that provides the recommended groups and escaperooms to be played
+* `i_escaped <escaperoom>`: registers that someone played an escaperoom (done)
+* `who_escaped [escaperoom]`: lists the people that played an escaperoom (done)
+* `where_escaped [@-mention]`: lists the rooms played by someone (done)
+* `lets_escape [timeslot]`: plans a escaperoom for that day or reports when there is a game planned. Let's people register by adding reaction emoji (done)
+* `start_escape`: kicks off the matchmaking that provides the recommended groups and escaperooms to be played (done)
 
 # logging
 when the user chooses the option to log a played escaperoom, the following steps follow:
